@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://elloza.com/teachbook_python_bionformatics/es/intro.html"><strong>Leer el TeachBook</strong></a> ·
   <a href="README.en.md"><strong>English version</strong></a> ·
   <a href="https://especialistabioinformatica.usal.es/asignaturas/python/">Asignatura en la USAL</a>
 </p>
