@@ -10,6 +10,10 @@
 </p>
 
 <p align="center">
+  <img src="assets/diploma-usal.png" width="540" alt="Logotipo del Diploma de Especialización en Bioinformática y Genómica Computacional de la Universidad de Salamanca">
+</p>
+
+<p align="center">
   <a href="https://elloza.com/teachbook_python_bionformatics/es/intro.html"><strong>Leer el TeachBook</strong></a> ·
   <a href="README.en.md"><strong>English version</strong></a> ·
   <a href="https://especialistabioinformatica.usal.es/asignaturas/python/">Asignatura en la USAL</a>
@@ -28,4 +32,4 @@ Elige una práctica y ejecuta su primera celda para preparar los datos de ejempl
 
 ## Autoría y licencia
 
-Material docente de Álvaro Lozano Murciego. Los cuadernos y la ilustración de Heli se distribuyen bajo [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es).
+Material docente de Álvaro Lozano Murciego. Los cuadernos y la ilustración de Heli se distribuyen bajo [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es). Logotipo institucional de la Universidad de Salamanca.
