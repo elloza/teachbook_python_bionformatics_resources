@@ -1,0 +1,34 @@
+<p align="center">
+  <img src="assets/heli.png" width="156" alt="Heli, the TeachBook's purple python, wearing round glasses and a cardigan">
+</p>
+
+<h1 align="center">Python for computational genomics</h1>
+
+<p align="center">
+  Practice notebooks for the Specialization Diploma in Bioinformatics and Computational Genomics<br>
+  <strong>University of Salamanca</strong>
+</p>
+
+<p align="center">
+  <img src="assets/diploma-usal.png" width="540" alt="University of Salamanca logo for the Specialization Diploma in Bioinformatics and Computational Genomics">
+</p>
+
+<p align="center">
+  <a href="https://elloza.com/teachbook_python_bionformatics/en/intro.html"><strong>Read the TeachBook</strong></a> ·
+  <a href="README.md"><strong>Versión en español</strong></a> ·
+  <a href="https://especialistabioinformatica.usal.es/asignaturas/python/">Course at USAL</a>
+</p>
+
+## Practice in Google Colab
+
+In Colab, choose **File → Save a copy in Drive** and run the cells in order. You can also download the notebooks and open them in Jupyter.
+
+The session 6 notebook downloads the [RNA counts](data/06_numpy_scipy/) in exercise 2. To work offline, save [airway_counts.tsv](data/06_numpy_scipy/airway_counts.tsv) beside the notebook.
+
+| Session | Notebook in English | Colab |
+| :---: | --- | --- |
+| 6 | [DNA coverage and gene expression](notebooks/en/06_numpy_scipy.ipynb) | [![Open NumPy and SciPy in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/elloza/teachbook_python_bionformatics_resources/blob/main/notebooks/en/06_numpy_scipy.ipynb) |
+
+## Author and license
+
+Teaching material by Álvaro Lozano Murciego. The notebooks and Heli illustration are available under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Institutional logo from the University of Salamanca.
