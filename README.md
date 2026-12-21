@@ -23,11 +23,15 @@
 
 En Colab, elige **Archivo → Guardar una copia en Drive** y ejecuta las celdas en orden. También puedes descargar los cuadernos y abrirlos en Jupyter.
 
-La práctica 6 descarga los [recuentos de ARN](data/06_numpy_scipy/) al llegar al ejercicio 2. Para trabajar sin conexión, guarda [airway_counts.tsv](data/06_numpy_scipy/airway_counts.tsv) junto al cuaderno.
-
 | Sesión | Cuaderno en español | Colab |
 | :---: | --- | --- |
 | 6 | [Cobertura del ADN y expresión génica](notebooks/es/06_numpy_scipy.ipynb) | [![Abrir NumPy y SciPy en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/elloza/teachbook_python_bionformatics_resources/blob/main/notebooks/es/06_numpy_scipy.ipynb) |
+| 7 | [Del CSV a una figura de expresión génica](notebooks/es/07_pandas.ipynb) | [![Abrir pandas y Matplotlib en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/elloza/teachbook_python_bionformatics_resources/blob/main/notebooks/es/07_pandas.ipynb) |
+
+Los cuadernos descargan los datos al ejecutar las celdas. Si vas a trabajar sin conexión, guarda estos ficheros junto al cuaderno.
+
+- **Sesión 6.** [Recuentos de ARN](data/06_numpy_scipy/airway_counts.tsv) a partir del ejercicio 2.
+- **Sesión 7.** [Ocho muestras de ARN](data/07_pandas/airway_s07.csv) para la práctica y [la matriz de recuentos de la sesión 6](data/06_numpy_scipy/airway_counts.tsv) para el Reto +.
 
 ## Autoría y licencia
 

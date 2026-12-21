@@ -23,11 +23,15 @@
 
 In Colab, choose **File → Save a copy in Drive** and run the cells in order. You can also download the notebooks and open them in Jupyter.
 
-The session 6 notebook downloads the [RNA counts](data/06_numpy_scipy/) in exercise 2. To work offline, save [airway_counts.tsv](data/06_numpy_scipy/airway_counts.tsv) beside the notebook.
-
 | Session | Notebook in English | Colab |
 | :---: | --- | --- |
 | 6 | [DNA coverage and gene expression](notebooks/en/06_numpy_scipy.ipynb) | [![Open NumPy and SciPy in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/elloza/teachbook_python_bionformatics_resources/blob/main/notebooks/en/06_numpy_scipy.ipynb) |
+| 7 | [From CSV to a gene expression plot](notebooks/en/07_pandas.ipynb) | [![Open pandas and Matplotlib in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/elloza/teachbook_python_bionformatics_resources/blob/main/notebooks/en/07_pandas.ipynb) |
+
+The notebooks download the data as you run the cells. To work offline, save these files in the same folder as the notebook.
+
+- **Session 6.** Use the [RNA counts](data/06_numpy_scipy/airway_counts.tsv) from exercise 2 onwards.
+- **Session 7.** Use the [eight RNA samples](data/07_pandas/airway_s07.csv) for the practical and the [count matrix from session 6](data/06_numpy_scipy/airway_counts.tsv) for Challenge +.
 
 ## Author and license
 
